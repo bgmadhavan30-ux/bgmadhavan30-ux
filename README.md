@@ -17,8 +17,8 @@ Interested in building practical projects, exploring new technologies, and conti
 TECHNICAL SKILLS
 
 -> Data Analytics - Power BI, SQL                                                                                             
--> Programming - Python
--> Development - Full Stack Development
+-> Programming - Python                                                                                                       
+-> Development - Full Stack Development                                                                                       
 -> Tools - Power BI, Git, GitHub
 
 ---
