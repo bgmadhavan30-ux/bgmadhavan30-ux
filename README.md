@@ -16,11 +16,10 @@ Interested in building practical projects, exploring new technologies, and conti
 
 TECHNICAL SKILLS
 
-Category| Technologies
-Data Analytics| Power BI, SQL
-Programming| Python
-Development| Full Stack Development
-Tools| Power BI, Git, GitHub
+-> Data Analytics  Power BI, SQL
+-> Programming - Python
+-> Development - Full Stack Development
+-> Tools - Power BI, Git, GitHub
 
 ---
 
