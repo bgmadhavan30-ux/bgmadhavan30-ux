@@ -1,16 +1,44 @@
 ## Hi there 👋
 
-<!--
-**bgmadhavan30-ux/bgmadhavan30-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MADHAVAN B.G.
 
-Here are some ideas to get you started:
+Engineering Student | Data Analytics | Full Stack Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ABOUT ME
+
+Engineering student interested in technology, data analytics, and software development.
+
+I enjoy learning new technologies and building practical projects.
+
+TECHNICAL SKILLS
+
+- Power BI
+- SQL
+- Python
+- Data Analytics
+- Full Stack Development
+
+FEATURED PROJECTS
+
+01. Blinkit Data Analysis
+
+Power BI dashboard exploring sales performance and business insights.
+
+02. Customer Churn Analysis
+
+Power BI dashboard analyzing customer churn and retention patterns.
+
+CURRENTLY LEARNING
+
+- Full Stack Development
+- Web Technologies
+- Data Structures and Algorithms
+
+CONNECT
+
+- GitHub: bgmadhavan30-ux
+- LinkedIn: https://www.linkedin.com/in/madhavanbg
+
+Always learning. Always building.
+
+
