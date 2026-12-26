@@ -2,43 +2,65 @@
 
 MADHAVAN B.G.
 
-Engineering Student | Data Analytics | Full Stack Development
+ENGINEERING STUDENT | DATA ANALYTICS | FULL STACK DEVELOPMENT
+
+---
 
 ABOUT ME
 
-Engineering student interested in technology, data analytics, and software development.
+Engineering student passionate about technology, data analytics, and software development.
 
-I enjoy learning new technologies and building practical projects.
+Interested in building practical projects, exploring new technologies, and continuously improving technical skills.
+
+---
 
 TECHNICAL SKILLS
 
-- Power BI
-- SQL
-- Python
-- Data Analytics
-- Full Stack Development
+Category| Technologies
+Data Analytics| Power BI, SQL
+Programming| Python
+Development| Full Stack Development
+Tools| Power BI, Git, GitHub
+
+---
 
 FEATURED PROJECTS
 
 01. Blinkit Data Analysis
 
-Power BI dashboard exploring sales performance and business insights.
+A Power BI dashboard focused on analyzing sales performance and generating business insights.
+
+Tools: Power BI, Power Query, DAX
+
+"VIEW PROJECT →" (https://github.com/bgmadhavan30-ux/Blinkit-Analysis)
+
+---
 
 02. Customer Churn Analysis
 
-Power BI dashboard analyzing customer churn and retention patterns.
+A Power BI dashboard designed to analyze customer churn patterns and understand customer retention.
+
+Tools: Power BI, Power Query, DAX
+
+"VIEW PROJECT →" (https://github.com/bgmadhavan30-ux/Customer-Churn-Analysis)
+
+---
 
 CURRENTLY LEARNING
 
 - Full Stack Development
 - Web Technologies
 - Data Structures and Algorithms
+- Problem Solving
 
-CONNECT
+---
 
-- GitHub: bgmadhavan30-ux
-- LinkedIn: https://www.linkedin.com/in/madhavanbg
+CONNECT WITH ME
 
-Always learning. Always building.
+- GitHub: "bgmadhavan30-ux" (https://github.com/bgmadhavan30-ux)
+- LinkedIn: [Add your LinkedIn profile URL]
 
+---
+
+LEARN. BUILD. IMPROVE.
 
