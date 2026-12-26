@@ -32,7 +32,7 @@ A Power BI dashboard focused on analyzing sales performance and generating busin
 
 Tools: Power BI, Power Query, DAX
 
-"VIEW PROJECT →" (https://github.com/bgmadhavan30-ux/Blinkit-Analysis)
+VIEW PROJECT → (https://github.com/bgmadhavan30-ux/Blinkit-Analysis)
 
 ---
 
@@ -42,7 +42,7 @@ A Power BI dashboard designed to analyze customer churn patterns and understand 
 
 Tools: Power BI, Power Query, DAX
 
-"VIEW PROJECT →" (https://github.com/bgmadhavan30-ux/Customer-Churn-Analysis)
+VIEW PROJECT → (https://github.com/bgmadhavan30-ux/Customer-Churn-Analysis)
 
 ---
 
@@ -57,8 +57,8 @@ CURRENTLY LEARNING
 
 CONNECT WITH ME
 
-- GitHub: "bgmadhavan30-ux" (https://github.com/bgmadhavan30-ux)
-- LinkedIn: [Add your LinkedIn profile URL]
+- GitHub: bgmadhavan30-ux (https://github.com/bgmadhavan30-ux)
+- LinkedIn: https://www.linkedin.com/in/madhavanbg/
 
 ---
 
